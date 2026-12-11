@@ -19,77 +19,36 @@
   <link rel="apple-touch-icon" href="https://github.com/samsesh/samsesh.net/raw/main/Logo/apple-touch-icon.png">
   <link rel="icon" type="image/x-icon" href="https://github.com/samsesh/samsesh.net/raw/main/Logo/favicon.ico">
   <title>Donate to SamSesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f2f2f2;
-      margin: 0;
-      padding: 20px;
-    }
-    .container {
-      max-width: 800px;
-      margin: auto;
-      background: white;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
-    }
-    h1 {
-      text-align: center;
-      color: #333;
-    }
-    h2 {
-      color: #555;
-      border-bottom: 2px solid #007bff;
-      padding-bottom: 5px;
-    }
-    .donation-section {
-      margin: 20px 0;
-    }
-    .donation-link {
-      display: inline-block;
-      margin: 10px 5px;
-      padding: 10px 15px;
-      border-radius: 5px;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .paypal { background-color: #0070ba; }
-    .crypto { background-color: #f2a900; }
-    .reymit { background-color: #8a2be2; }
-    .idpay { background-color: #1e90ff; }
-    .zarinpal { background-color: #F2BE09; }
-    .patreon { background-color: #ff424d; }
-    .address {
-      font-family: monospace;
-      background: #f3f3f3;
-      padding: 8px;
-      margin: 5px 0;
-      display: inline-block;
-    }
-    .qr-code {
-      display: inline-block;
-      vertical-align: middle;
-      margin-left: 10px;
-    }
-    .github-link {
-      display: block;
-      text-align: center;
-      margin-top: 20px;
-      font-size: 14px;
-      color: #007bff;
-    }
-    .github-link a {
-      text-decoration: none;
-      color: #007bff;
-    }
+    :root{--bg:#15171a;--fg:#d2d2d2;--bright:#fff;--dim:#848484;--user:#8ae234;--path:#3465a4;--link:#729fcf}
+    *{box-sizing:border-box}
+    body{font-family:'Roboto Mono',monospace;font-size:12px;line-height:1.5;background:var(--bg);color:var(--fg);margin:0;padding:16px 14px}
+    ::selection{background:var(--fg);color:var(--bg)}
+    .container{max-width:80ch;margin:auto}
+    .prompt{color:var(--dim);margin:0}
+    .prompt b{color:var(--user);font-weight:500}
+    .prompt i{color:var(--link);font-style:normal}
+    h1{font-size:12px;color:var(--bright);margin:.5em 0}
+    h2{font-size:12px;color:var(--user);margin:1.5em 0 .5em}
+    h2::before{content:"── "}
+    h2::after{content:" ──────────────────"}
+    a{color:var(--link)}
+    .donation-link{display:inline-block;margin:4px 6px 4px 0;padding:2px 8px;border:1px solid var(--dim);color:var(--bright);text-decoration:none}
+    .donation-link:hover{background:var(--fg);color:var(--bg)}
+    .address{color:var(--bright);word-break:break-all;display:inline-block}
+    .qr-code{display:block;margin:6px 0;background:#fff;padding:4px;width:100px;height:100px}
+    p{margin:.5em 0}
+    strong{color:var(--user);font-weight:500}
+    .github-link{margin-top:1.5em;color:var(--dim)}
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>💸 Donate to Support SamSesh</h1>
+    <p class="prompt"><b>samsesh@donate</b>:<i>~</i>$ cat donate.txt</p>
+    <h1>Donate to Support SamSesh</h1>
     <p>Your support helps me keep creating and improving! Thank you for considering a donation.</p>
 
     <div class="donation-section">
@@ -132,7 +91,9 @@
       </a>
     </div>
 
-    <p>🙏 Thank you for your generosity!</p>
+    <p>Thank you for your generosity!</p>
+    <p class="prompt"><b>samsesh@donate</b>:<i>~</i>$ cd ..</p>
+    <p>← back to <a href="https://samsesh.net">samsesh.net</a></p>
 
     <div class="github-link">
       <p>See this page on <a href="https://github.com/samsesh/donate" target="_blank">GitHub</a></p>
